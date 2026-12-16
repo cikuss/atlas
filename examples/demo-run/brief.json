@@ -1,0 +1,58 @@
+{
+  "title": "Message board or central orchestrator",
+  "summary": "Use a board when the path through the work is not known in advance and agents may need to ask each other questions. Use an orchestrator when the workflow is fixed and only the content varies.",
+  "sections": [
+    {
+      "heading": "Where a board helps",
+      "body": "In a message-board design each agent runs on its own and communicates only by appending typed messages to a shared log.",
+      "sourceIds": [
+        "message-board-pattern.md#1"
+      ]
+    },
+    {
+      "heading": "Where an orchestrator helps",
+      "body": "A central orchestrator is a single controller that calls each agent in turn and decides what happens next.",
+      "sourceIds": [
+        "orchestrator-pattern.md#1"
+      ]
+    },
+    {
+      "heading": "What practice suggests",
+      "body": "The first project used a central controller and finished every run in the same order.",
+      "sourceIds": [
+        "field-notes.txt#1"
+      ]
+    }
+  ],
+  "citations": [
+    {
+      "sourceId": "message-board-pattern.md#1",
+      "claim": "In a message-board design each agent runs on its own and communicates only by appending typed messages to a shared log.",
+      "quote": "In a message-board design each agent runs on its own and communicates only by appending typed messages to a shared log."
+    },
+    {
+      "sourceId": "field-notes.txt#1",
+      "claim": "The first project used a central controller and finished every run in the same order.",
+      "quote": "The first project used a central controller and finished every run in the same order."
+    },
+    {
+      "sourceId": "orchestrator-pattern.md#1",
+      "claim": "A central orchestrator is a single controller that calls each agent in turn and decides what happens next.",
+      "quote": "A central orchestrator is a single controller that calls each agent in turn and decides what happens next."
+    }
+  ],
+  "conflicts": [
+    {
+      "claim": "Which design is easier to run.",
+      "sources": [
+        "message-board-pattern.md#1",
+        "orchestrator-pattern.md#1"
+      ],
+      "note": "The orchestrator source stresses predictability; the board source accepts less predictable runs in exchange for flexibility."
+    }
+  ],
+  "openQuestions": [
+    "How much quality is gained or lost per task type?",
+    "What does a hard message cap cost in lost results?"
+  ]
+}

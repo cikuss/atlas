@@ -1,0 +1,9 @@
+Field notes from two small agent projects.
+
+The first project used a central controller and finished every run in the same order. Debugging was easy because the order never changed.
+
+The second project used a message board. Runs were more varied and sometimes took a route nobody had planned, which produced a better result on ambiguous briefs and a worse one on simple briefs.
+
+Both projects needed a hard cap on model calls. The board project needed it sooner, because an agent that keeps asking questions can keep the run alive indefinitely.
+
+Neither project measured quality with a benchmark; these notes are impressions, not results.

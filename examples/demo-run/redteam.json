@@ -1,0 +1,11 @@
+{
+  "unsupportedClaims": [
+    "No source measures quality; the field notes say so themselves."
+  ],
+  "missingAngles": [
+    "Cost per run is mentioned but never quantified."
+  ],
+  "riskyAssertions": [
+    "Calling either design \"better\" without a task in mind."
+  ]
+}

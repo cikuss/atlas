@@ -1,0 +1,12 @@
+{
+  "question": "When is a shared message board a better way to coordinate LLM agents than a central orchestrator?",
+  "plan": {
+    "queries": [
+      "message board agents communicate",
+      "central orchestrator coordination",
+      "limits loops cost"
+    ]
+  },
+  "citationCount": 3,
+  "sourceCount": 3
+}
